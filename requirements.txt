@@ -1,5 +1,6 @@
 streamlit
 pandas
+tabulate
 langchain
 langchain-experimental
 langchain-google-genai
